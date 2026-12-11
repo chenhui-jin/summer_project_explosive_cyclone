@@ -1,5 +1,19 @@
 # Data folders are not included in the repo, usually to big!
-data/
+# ---- data/ : ignore contents, keep structure ----
+data/*
+
+# raw: track only the SEP2016 symlink
+!data/raw/
+data/raw/*
+!data/raw/SEP2016
+
+# derived/tracking: keep the folder skeleton (.gitkeep) and small txt outputs
+!data/derived/
+data/derived/*
+!data/derived/tracking/
+data/derived/tracking/*/*
+!data/derived/tracking/*/.gitkeep
+!data/derived/tracking/txt/*.txt
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
