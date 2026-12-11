@@ -1,0 +1,28 @@
+#!/bin/bash
+#PBS -P if69
+#PBS -q copyq
+#PBS -N k102if69
+#PBS -l ncpus=1
+#PBS -l mem=8GB
+#PBS -l walltime=06:00:00
+#PBS -l storage=scratch/k10+scratch/if69
+#PBS -l wd
+#PBS -j oe
+
+set -euo pipefail
+
+# Source and destination directories
+SRC=/scratch/k10/cj0591/SEP2016
+DST=/scratch/if69/cj0591/SEP2016
+
+
+# Resume the interrupted transfer
+rsync -avh --partial --info=progress2 \
+    "$SRC/" "$DST/"
+
+echo "Transfer completed."
+
+# Check files remaining in source against destination
+rsync -avhnc "$SRC/" "$DST/"
+
+echo "Verification completed."
