@@ -10,7 +10,7 @@ summer_project_explosive_cyclone/
 ├── analysis
 │   ├── example.ipynb
 │   └── figures
-├── data -> /g/data/$PROJECT if69/$USER/summer_project_explosive_cyclone/data
+├── data
 │   ├── derived
 │   └── raw
 │       └── DO_NOT_EDIT
