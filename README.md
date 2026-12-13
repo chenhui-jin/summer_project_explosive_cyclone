@@ -1,4 +1,4 @@
-# summer_project_explosive_cyclone
+# Summer project: explosive cyclone in ACCESS-rAM3
 
 The summer project investigate a case study of explosive cyclone in Australian region in September 2016. The event is simulated using ACCESS-rAM3 Flagship suite for various resolutions and scientific configurations.
 
